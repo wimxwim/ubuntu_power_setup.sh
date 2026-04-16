@@ -1,0 +1,1 @@
+# ubuntu_power_setup.sh
